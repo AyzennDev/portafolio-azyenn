@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect width="220" height="675" fill="#0F172A"/>
+  <rect x="24" y="26" width="34" height="34" rx="9" fill="#4F46E5"/>
+  <text x="70" y="49" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">PymeHub</text>
+  <text x="70" y="65" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#94A3B8">MARKETPLACE</text>
+  <rect x="24" y="116" width="172" height="40" rx="9" fill="#1E293B"/>
+  <rect x="36" y="129" width="14" height="14" rx="3" fill="#818CF8"/>
+  <text x="60" y="141" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#F1F5F9">Panel general</text>
+  <rect x="36" y="184" width="12" height="12" rx="3" fill="#475569"/>
+  <text x="58" y="195" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#94A3B8">Tiendas</text>
+  <rect x="36" y="222" width="12" height="12" rx="3" fill="#475569"/>
+  <text x="58" y="233" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#94A3B8">Catálogo</text>
+  <rect x="36" y="260" width="12" height="12" rx="3" fill="#475569"/>
+  <text x="58" y="271" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#94A3B8">Órdenes</text>
+  <rect x="36" y="298" width="12" height="12" rx="3" fill="#475569"/>
+  <text x="58" y="309" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#94A3B8">Pagos</text>
+  <rect x="36" y="336" width="12" height="12" rx="3" fill="#475569"/>
+  <text x="58" y="347" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#94A3B8">Vendedores</text>
+  <rect x="24" y="590" width="172" height="56" rx="10" fill="#1E293B"/>
+  <circle cx="47" cy="618" r="14" fill="#334155"/>
+  <text x="68" y="615" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Comercio local</text>
+  <text x="68" y="630" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#94A3B8">Vendedor</text>
+
+  <text x="256" y="56" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#0F172A">Panel del marketplace</text>
+  <text x="256" y="78" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#64748B">Gestión multi-vendedor · Órdenes, catálogos y pagos</text>
+  <rect x="996" y="38" width="172" height="38" rx="9" fill="#4F46E5"/>
+  <text x="1022" y="62" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">+ Nueva tienda</text>
+
+  <rect x="256" y="108" width="280" height="112" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="272" y="124" width="36" height="36" rx="9" fill="#EEF2FF"/>
+  <rect x="281" y="133" width="18" height="18" rx="3" stroke="#4F46E5" stroke-width="2.5"/>
+  <path d="M281 139h18M287 133v18" stroke="#4F46E5" stroke-width="1.5"/>
+  <text x="272" y="186" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#0F172A">12</text>
+  <text x="272" y="204" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#64748B">Tiendas activas</text>
+  <rect x="440" y="124" width="80" height="20" rx="10" fill="#EEF2FF"/>
+  <text x="452" y="138" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#4338CA">+3 nuevas</text>
+
+  <rect x="556" y="108" width="280" height="112" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="572" y="124" width="36" height="36" rx="9" fill="#E0E7FF"/>
+  <path d="M580 132h20l-2 14h-16l-2-14Z" stroke="#4F46E5" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M584 132a4 4 0 0 1 8 0" stroke="#4F46E5" stroke-width="2"/>
+  <text x="572" y="186" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#0F172A">48</text>
+  <text x="572" y="204" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#64748B">Órdenes hoy</text>
+  <rect x="740" y="124" width="80" height="20" rx="10" fill="#DCFCE7"/>
+  <text x="752" y="138" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#15803D">MP pagado</text>
+
+  <rect x="856" y="108" width="312" height="112" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="872" y="124" width="36" height="36" rx="9" fill="#DCFCE7"/>
+  <text x="880" y="148" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#16A34A">$</text>
+  <text x="872" y="186" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#0F172A">$4.2M</text>
+  <text x="872" y="204" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#64748B">Ventas este mes</text>
+
+  <rect x="256" y="244" width="912" height="388" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="276" y="278" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Órdenes recientes</text>
+  <rect x="1000" y="260" width="148" height="32" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="1016" y="280" font-family="Inter, Segoe UI, sans-serif" font-size="10" fill="#64748B">Buscar orden...</text>
+
+  <rect x="276" y="308" width="872" height="40" rx="7" fill="#F8FAFC"/>
+  <text x="292" y="333" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#64748B">ORDEN</text>
+  <text x="440" y="333" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#64748B">TIENDA</text>
+  <text x="620" y="333" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#64748B">PRODUCTO</text>
+  <text x="820" y="333" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#64748B">ESTADO PAGO</text>
+  <text x="1050" y="333" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#64748B">TOTAL</text>
+
+  <text x="292" y="378" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#0F172A">#ORD-1042</text>
+  <text x="440" y="378" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">Verde Market</text>
+  <text x="620" y="378" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">Café 1kg</text>
+  <rect x="820" y="364" width="86" height="20" rx="10" fill="#DCFCE7"/>
+  <text x="835" y="378" font-family="Inter, Segoe UI, sans-serif" font-size="9" font-weight="600" fill="#15803D">Aprobado</text>
+  <text x="1054" y="378" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#0F172A">$12.990</text>
+
+  <text x="292" y="428" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#0F172A">#ORD-1041</text>
+  <text x="440" y="428" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">Tech Store</text>
+  <text x="620" y="428" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">Audífonos BT</text>
+  <rect x="820" y="414" width="86" height="20" rx="10" fill="#FEF3C7"/>
+  <text x="833" y="428" font-family="Inter, Segoe UI, sans-serif" font-size="9" font-weight="600" fill="#B45309">Pendiente</text>
+  <text x="1054" y="428" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#0F172A">$29.990</text>
+
+  <text x="292" y="478" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#0F172A">#ORD-1040</text>
+  <text x="440" y="478" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">Deco Hogar</text>
+  <text x="620" y="478" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">Lámpara mesa</text>
+  <rect x="820" y="464" width="86" height="20" rx="10" fill="#DCFCE7"/>
+  <text x="835" y="478" font-family="Inter, Segoe UI, sans-serif" font-size="9" font-weight="600" fill="#15803D">Aprobado</text>
+  <text x="1054" y="478" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#0F172A">$18.500</text>
+
+  <text x="292" y="528" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#0F172A">#ORD-1039</text>
+  <text x="440" y="528" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">Verde Market</text>
+  <text x="620" y="528" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">Té verde x20</text>
+  <rect x="820" y="514" width="86" height="20" rx="10" fill="#E0E7FF"/>
+  <text x="832" y="528" font-family="Inter, Segoe UI, sans-serif" font-size="9" font-weight="600" fill="#4338CA">En proceso</text>
+  <text x="1054" y="528" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#0F172A">$6.490</text>
+
+  <rect x="288" y="574" width="860" height="1" fill="#F1F5F9"/>
+  <text x="292" y="603" font-family="Inter, Segoe UI, sans-serif" font-size="10" fill="#94A3B8">Mostrando 4 de 320 órdenes</text>
+</svg>

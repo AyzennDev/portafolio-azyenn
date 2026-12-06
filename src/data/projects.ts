@@ -92,6 +92,33 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "pymehub",
+    title: "PymeHub — Plataforma E-Commerce Multi-vendedor",
+    category: "Web Full-Stack",
+    description:
+      "Marketplace web diseñado para digitalizar las ventas de pequeñas y medianas empresas (PYMEs) locales, centralizando múltiples tiendas y catálogos en un solo ecosistema de compra con pagos integrados.",
+    stack: ["Python", "Flask", "PostgreSQL", "Mercado Pago API", "HTML/CSS"],
+    demoUrl: "https://github.com/usuario/pymehub",
+    repoUrl: "https://github.com/usuario/pymehub",
+    image: "/projects/pymehub.svg",
+    year: "2025",
+    role: "Desarrollo full-stack",
+    architecture:
+      "Backend en Python con Flask y PostgreSQL como base de datos relacional, estructurado para soportar múltiples vendedores dentro de un mismo ecosistema: cada tienda administra su propio catálogo, inventario y perfil, mientras las órdenes se consolidan en un flujo común. El checkout se integra con la API de Mercado Pago para procesar pagos reales y gestionar los estados de cada transacción.",
+    challenges: [
+      "Modelar una arquitectura multi-vendedor con inventarios, perfiles de tienda y órdenes independientes sobre una única base de datos relacional.",
+      "Implementar un checkout real con Mercado Pago, controlando estados de transacción y confirmación de pedidos.",
+      "Desarrollar la autenticación de usuarios y vendedores junto con la lógica de negocio y el modelado de datos.",
+    ],
+    features: [
+      "Catálogo centralizado con múltiples tiendas y productos independientes.",
+      "Gestión de inventario y perfil propio para cada vendedor.",
+      "Checkout con pagos integrados mediante la API de Mercado Pago.",
+      "Seguimiento de órdenes y estados de transacción por pedido.",
+      "Autenticación separada para compradores y vendedores.",
+    ],
+  },
+  {
     id: "pos-cafeteria",
     title: "POS e Inventario para Cafetería",
     category: "Escritorio / Python",

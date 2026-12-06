@@ -26,7 +26,7 @@ export const profile = {
   cv: asset("/cv/sebastian-ponce-cv.pdf"),
   stats: [
     { value: "2026", label: "Egreso de Ingeniería" },
-    { value: "3", label: "Proyectos destacados" },
+    { value: "4", label: "Proyectos destacados" },
     { value: "Full-Stack", label: "Perfil de desarrollo" },
   ],
 };
