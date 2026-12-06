@@ -41,7 +41,7 @@ export const projects: Project[] = [
     demoUrl: "https://sitmed-demo.vercel.app",
     repoUrl: "https://github.com/usuario/sitmed",
     image: "/projects/sitmed.svg",
-    year: "2025",
+    year: "2026",
     role: "Diseño & desarrollo full-stack",
     architecture:
       "Aplicación full-stack sobre Next.js App Router con Server Actions para las operaciones críticas, PostgreSQL como fuente de verdad y Prisma ORM para el modelo de datos. La interfaz combina componentes de Ant Design con utilidades de Tailwind CSS y separa la lógica de trazabilidad en servicios reutilizables.",
@@ -116,33 +116,6 @@ export const projects: Project[] = [
       "Reportes financieros y de inventario exportados a Excel.",
       "Historial de ventas y consulta de movimientos por fecha.",
       "Operación local sin necesidad de conexión permanente.",
-    ],
-  },
-  {
-    id: "japanese-learning",
-    title: "App de Aprendizaje de Japonés",
-    category: "Escritorio / Python",
-    description:
-      "Herramienta de escritorio para la práctica de vocabulario español-japonés y reconocimiento de silabarios (Hiragana y Katakana) con persistencia de progreso local.",
-    stack: ["Python", "CustomTkinter", "SQLite"],
-    demoUrl: "https://github.com/usuario/japanese-app/releases",
-    repoUrl: "https://github.com/usuario/japanese-app",
-    image: "/projects/japanese.svg",
-    year: "2025",
-    role: "Desarrollo de escritorio",
-    architecture:
-      "Aplicación de escritorio en Python con CustomTkinter y SQLite para almacenar vocabulario, sesiones y progreso. La navegación se organiza en vistas de práctica y repaso, con lógica de repetición y persistencia local para conservar el avance entre sesiones.",
-    challenges: [
-      "Estructurar el contenido de vocabulario y silabarios para permitir práctica y repaso sin duplicar datos.",
-      "Persistir el progreso de forma simple y confiable en un entorno de escritorio local.",
-      "Mantener una interfaz clara para caracteres japoneses y textos en español.",
-    ],
-    features: [
-      "Práctica de vocabulario español-japonés por categorías.",
-      "Ejercicios de reconocimiento de Hiragana y Katakana.",
-      "Persistencia local del progreso y estadísticas de acierto.",
-      "Modos de repaso para reforzar contenido con errores previos.",
-      "Interfaz de escritorio con soporte para caracteres japoneses.",
     ],
   },
 ];
