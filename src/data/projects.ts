@@ -98,9 +98,9 @@ export const projects: Project[] = [
     description:
       "Marketplace web diseñado para digitalizar las ventas de pequeñas y medianas empresas (PYMEs) locales, centralizando múltiples tiendas y catálogos en un solo ecosistema de compra con pagos integrados.",
     stack: ["Python", "Flask", "PostgreSQL", "Mercado Pago API", "HTML/CSS"],
-    demoUrl: "https://github.com/usuario/pymehub",
-    repoUrl: "https://github.com/usuario/pymehub",
-    image: "/projects/pymehub.svg",
+    demoUrl: "https://ayzenndev.github.io/pymehub/",
+    repoUrl: "https://github.com/AyzennDev/pymehub",
+    image: "/projects/pymehub.jpg",
     year: "2025",
     role: "Desarrollo full-stack",
     architecture:
