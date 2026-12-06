@@ -71,7 +71,7 @@ export const projects: Project[] = [
       "shadcn/ui",
       "Framer Motion",
     ],
-    demoUrl: "https://torneo-valorant.vercel.app",
+    demoUrl: "https://valorant-cup-2026.vercel.app/#matches",
     repoUrl: "https://github.com/usuario/valorant-tournament",
     image: "/projects/valorant.svg",
     year: "2026",
