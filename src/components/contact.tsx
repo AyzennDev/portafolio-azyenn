@@ -69,9 +69,8 @@ export function Contact() {
                   ¿Conversamos sobre tu próximo proyecto?
                 </h2>
                 <p className="mt-3 max-w-md text-[15px] leading-relaxed text-slate-600">
-                  Estoy disponible para oportunidades como desarrollador junior,
-                  soporte técnico y proyectos freelance. Escríbeme y te
-                  responderé a la brevedad.
+                  Estoy disponible para oportunidades laborales y proyectos.
+                  Escríbeme y te responderé a la brevedad.
                 </p>
 
                 <div className="mt-8 flex flex-col gap-3">
@@ -93,16 +92,22 @@ export function Contact() {
                       </div>
                     </div>
                     <Button
-                      variant="ghost"
-                      size="icon-sm"
+                      variant="outline"
+                      size="sm"
                       onClick={copyEmail}
-                      aria-label="Copiar email"
-                      className="text-slate-500 hover:text-slate-700"
+                      aria-live="polite"
+                      className="min-w-28 shrink-0 justify-center"
                     >
                       {copied ? (
-                        <Check className="text-emerald-600" />
+                        <>
+                          <Check className="text-emerald-600" />
+                          ¡Copiado!
+                        </>
                       ) : (
-                        <Copy />
+                        <>
+                          <Copy />
+                          Copiar correo
+                        </>
                       )}
                     </Button>
                   </div>

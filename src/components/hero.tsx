@@ -143,7 +143,7 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
             className="mt-7 text-4xl leading-[1.08] font-semibold tracking-tight text-slate-900 text-balance sm:text-5xl lg:text-[3.4rem]"
           >
-            Analista Programador{" "}
+            Ingeniero en Informática{" "}
             <span className="block text-slate-500">&amp;</span>
             <span className="block">
               Desarrollador{" "}
@@ -305,7 +305,7 @@ export function Hero() {
                 Desarrollo Full-Stack
               </span>
               <span className="font-mono text-[10px] text-slate-500">
-                JavaScript · Python
+                Next.js · TypeScript
               </span>
             </div>
           </motion.div>
@@ -319,10 +319,10 @@ export function Hero() {
             </span>
             <div className="flex flex-col leading-tight">
               <span className="text-xs font-semibold text-slate-900">
-                Bases de datos
+                Datos &amp; Procesos
               </span>
               <span className="font-mono text-[10px] text-slate-500">
-                MySQL · Excel
+                PostgreSQL · Python
               </span>
             </div>
           </motion.div>

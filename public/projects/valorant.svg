@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#0B0B12"/>
+  <rect width="1200" height="76" fill="#111120"/>
+  <rect x="32" y="24" width="28" height="28" rx="7" fill="#FF4655"/>
+  <path d="M36 46l8-16 8 16H36z" fill="#0B0B12"/>
+  <text x="74" y="45" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" letter-spacing="1">VALORANT TOURNAMENT</text>
+  <text x="74" y="60" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#FF8A94" letter-spacing="2">AYZENN CUP · SPLIT 2</text>
+  <rect x="900" y="24" width="74" height="28" rx="7" fill="#1A1A2E" stroke="#2A2A44"/>
+  <text x="916" y="42" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="600" fill="#C7C7DA">Brackets</text>
+  <rect x="980" y="24" width="80" height="28" rx="7" fill="#FF4655"/>
+  <text x="1001" y="42" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">PICK'EM</text>
+  <rect x="1072" y="24" width="96" height="28" rx="7" fill="#1A1A2E" stroke="#2A2A44"/>
+  <text x="1093" y="42" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="600" fill="#C7C7DA">Admin</text>
+
+  <text x="32" y="124" font-family="Inter, Segoe UI, sans-serif" font-size="26" font-weight="800" fill="#FFFFFF">Fase eliminatoria</text>
+  <text x="32" y="146" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#8B8BA7">Cuartos de final · Bo3 · Valorant PC</text>
+  <rect x="950" y="104" width="218" height="46" rx="10" fill="#14142A" stroke="#2A2A44"/>
+  <text x="970" y="123" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#8B8BA7">EN VIVO</text>
+  <circle cx="978" cy="135" r="3" fill="#FF4655"/>
+  <text x="990" y="138" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="600" fill="#E4E4F0">Sentinels vs LOUD · Mapa 2</text>
+
+  <rect x="32" y="174" width="1110" height="446" rx="14" fill="#111120" stroke="#22223A"/>
+  <text x="56" y="204" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#6E6E8A" letter-spacing="1">ROUND OF 8</text>
+  <text x="470" y="204" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#6E6E8A" letter-spacing="1">SEMIFINALES</text>
+  <text x="870" y="204" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#6E6E8A" letter-spacing="1">FINAL</text>
+
+  <rect x="56" y="222" width="230" height="66" rx="10" fill="#18182C" stroke="#2A2A44"/>
+  <circle cx="80" cy="245" r="11" fill="#FF4655"/>
+  <text x="100" y="249" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#F1F1F7">Sentinels</text>
+  <text x="256" y="249" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#FF4655">2</text>
+  <text x="100" y="272" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#A0A0B8">KRÜ Esports</text>
+  <text x="256" y="272" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#6E6E8A">0</text>
+  <rect x="56" y="300" width="230" height="66" rx="10" fill="#18182C" stroke="#2A2A44"/>
+  <circle cx="80" cy="323" r="11" fill="#4F46E5"/>
+  <text x="100" y="327" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#F1F1F7">LOUD</text>
+  <text x="256" y="327" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#FF4655">2</text>
+  <text x="100" y="350" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#A0A0B8">FURIA</text>
+  <text x="256" y="350" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#6E6E8A">1</text>
+  <rect x="56" y="378" width="230" height="66" rx="10" fill="#18182C" stroke="#2A2A44"/>
+  <circle cx="80" cy="401" r="11" fill="#0EA5E9"/>
+  <text x="100" y="405" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#F1F1F7">Paper Rex</text>
+  <text x="256" y="405" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#FF4655">2</text>
+  <text x="100" y="428" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#A0A0B8">DRX</text>
+  <text x="256" y="428" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#6E6E8A">1</text>
+  <rect x="56" y="456" width="230" height="66" rx="10" fill="#18182C" stroke="#2A2A44"/>
+  <circle cx="80" cy="479" r="11" fill="#22C55E"/>
+  <text x="100" y="483" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#F1F1F7">Fnatic</text>
+  <text x="256" y="483" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#FF4655">2</text>
+  <text x="100" y="506" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#A0A0B8">T1</text>
+  <text x="256" y="506" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#6E6E8A">0</text>
+
+  <path d="M286 255h60v-60h44" stroke="#3A3A5A" stroke-width="2"/>
+  <path d="M286 333h60v60h44" stroke="#3A3A5A" stroke-width="2"/>
+  <path d="M286 411h60v-60h44" stroke="#3A3A5A" stroke-width="2"/>
+  <path d="M286 489h60v60h44" stroke="#3A3A5A" stroke-width="2"/>
+
+  <rect x="390" y="177" width="250" height="72" rx="10" fill="#18182C" stroke="#FF4655"/>
+  <circle cx="414" cy="202" r="11" fill="#FF4655"/>
+  <text x="434" y="206" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#F1F1F7">Sentinels</text>
+  <text x="604" y="206" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#FF4655">2</text>
+  <text x="434" y="232" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#A0A0B8">LOUD</text>
+  <text x="604" y="232" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#6E6E8A">1</text>
+  <rect x="390" y="297" width="250" height="72" rx="10" fill="#18182C" stroke="#2A2A44"/>
+  <circle cx="414" cy="322" r="11" fill="#0EA5E9"/>
+  <text x="434" y="326" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#F1F1F7">Paper Rex</text>
+  <text x="604" y="326" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#FF4655">2</text>
+  <text x="434" y="352" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#A0A0B8">Fnatic</text>
+  <text x="604" y="352" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#6E6E8A">0</text>
+
+  <path d="M640 237h56v-60h44" stroke="#3A3A5A" stroke-width="2"/>
+  <path d="M640 333h56v60h44" stroke="#3A3A5A" stroke-width="2"/>
+
+  <rect x="740" y="246" width="230" height="130" rx="12" fill="#18182C" stroke="#FF4655" stroke-width="2"/>
+  <text x="762" y="274" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#FF8A94" letter-spacing="1">GRAN FINAL · BO5</text>
+  <circle cx="770" cy="302" r="12" fill="#FF4655"/>
+  <text x="792" y="307" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#F1F1F7">Sentinels</text>
+  <text x="938" y="307" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" fill="#FF4655">2</text>
+  <circle cx="770" cy="338" r="12" fill="#4F46E5"/>
+  <text x="792" y="343" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#F1F1F7">Paper Rex</text>
+  <text x="938" y="343" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" fill="#6E6E8A">1</text>
+  <text x="762" y="363" font-family="Inter, Segoe UI, sans-serif" font-size="8" fill="#6E6E8A">Ascent · Haven · Lotus</text>
+
+  <rect x="740" y="400" width="230" height="140" rx="12" fill="#14142A" stroke="#2A2A44"/>
+  <text x="760" y="426" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#E4E4F0">Pick'Em de la comunidad</text>
+  <rect x="760" y="442" width="190" height="34" rx="7" fill="#1D1D36"/>
+  <text x="774" y="463" font-family="Inter, Segoe UI, sans-serif" font-size="9" fill="#A0A0B8">Sentinels</text>
+  <text x="916" y="463" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#FF4655">62%</text>
+  <rect x="760" y="484" width="190" height="34" rx="7" fill="#1D1D36"/>
+  <text x="774" y="505" font-family="Inter, Segoe UI, sans-serif" font-size="9" fill="#A0A0B8">Paper Rex</text>
+  <text x="916" y="505" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#8B8BA7">38%</text>
+  <text x="760" y="534" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#6E6E8A">2.4K votos · cierra en 12 min</text>
+
+  <text x="56" y="590" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#5A5A78">SPONSORS</text>
+  <rect x="130" y="576" width="90" height="26" rx="6" fill="#14142A"/>
+  <text x="145" y="593" font-family="Inter, Segoe UI, sans-serif" font-size="9" font-weight="700" fill="#8B8BA7">RED BULL</text>
+  <rect x="230" y="576" width="90" height="26" rx="6" fill="#14142A"/>
+  <text x="248" y="593" font-family="Inter, Segoe UI, sans-serif" font-size="9" font-weight="700" fill="#8B8BA7">HYPERX</text>
+  <rect x="330" y="576" width="90" height="26" rx="6" fill="#14142A"/>
+  <text x="352" y="593" font-family="Inter, Segoe UI, sans-serif" font-size="9" font-weight="700" fill="#8B8BA7">SECRET</text>
+</svg>

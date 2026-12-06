@@ -1,240 +1,96 @@
 import {
-  Boxes,
-  Braces,
-  GraduationCap,
-  LayoutDashboard,
+  BarChart3,
+  Code2,
+  Database,
   type LucideIcon,
 } from "lucide-react";
 
-export type Accent = "indigo" | "sky" | "emerald" | "violet" | "amber" | "rose";
-
-export type ProjectCategory = "Práctica" | "Académico" | "Full-Stack";
-
-export type Project = {
-  id: string;
-  name: string;
-  tagline: string;
-  description: string;
-  category: ProjectCategory;
-  year: string;
-  role: string;
-  featured?: boolean;
-  icon: LucideIcon;
-  accent: Accent;
-  stack: string[];
-  metrics: { label: string; value: string }[];
-  highlights: string[];
-  links?: { repo?: string; demo?: string };
-};
+import { asset } from "@/lib/base-path";
 
 export const profile = {
   name: "Sebastián Ponce",
   brand: "Ayzenndev",
-  role: "Analista Programador & Desarrollador Full-Stack",
-  headline: "Analista Programador & Desarrollador Full-Stack",
-  status: "Estudiante de Ingeniería en Informática",
+  role: "Ingeniero en Informática & Desarrollador Full-Stack",
+  headline: "Ingeniero en Informática & Desarrollador Full-Stack",
+  status: "Ingeniería en Informática · INACAP",
   email: "sebastianponce98@gmail.com",
   phone: "+56 9 2384 8647",
   location: "Rancagua, Región de O'Higgins, Chile",
-  availability: "Disponible para oportunidades junior y proyectos",
+  availability: "Disponible para oportunidades laborales y proyectos",
   summary:
-    "Estudiante de Ingeniería en Informática y Técnico Analista Programador con experiencia en el ciclo completo de desarrollo de software y gestión de proyectos para el sector minero. Busco aportar soluciones tecnológicas prácticas, soporte técnico y desarrollo web orientado a procesos.",
+    "Desarrollador Full-Stack con formación en Ingeniería en Informática, enfocado en construir aplicaciones web modernas, sistemas de gestión escalables y soluciones que integran datos y procesos.",
   socials: {
-    github: "https://github.com/ayzenndev",
+    github: "https://github.com/AyzennDev",
     linkedin: "https://www.linkedin.com/in/sebastian-ponce-243799173",
   },
-  cv: "/cv/sebastian-ponce-cv.pdf",
+  cv: asset("/cv/sebastian-ponce-cv.pdf"),
   stats: [
-    { value: "2024", label: "Analista Programador titulado" },
-    { value: "Full-Stack", label: "Especialización en curso" },
-    { value: "Minería", label: "Experiencia de práctica" },
+    { value: "2026", label: "Egreso de Ingeniería" },
+    { value: "4", label: "Proyectos destacados" },
+    { value: "Full-Stack", label: "Perfil de desarrollo" },
   ],
 };
-
-export const projects: Project[] = [
-  {
-    id: "practica-mineria",
-    name: "Sistema de Gestión Minero",
-    tagline: "Práctica profesional en el sector minero",
-    description:
-      "Participación en el ciclo completo de desarrollo de software y gestión de proyectos para el sector minero. El trabajo combinó análisis de requerimientos, desarrollo de soluciones y soporte técnico nivel I a usuarios internos, coordinando necesidades entre distintas áreas.",
-    category: "Práctica",
-    year: "2025 — 2026",
-    role: "Práctica profesional",
-    featured: true,
-    icon: Boxes,
-    accent: "indigo",
-    stack: ["JavaScript", "Python", "MySQL", "Excel Avanzado", "Soporte TI"],
-    metrics: [
-      { value: "2025—26", label: "Periodo" },
-      { value: "Full-cycle", label: "Desarrollo" },
-      { value: "Nivel I", label: "Soporte" },
-    ],
-    highlights: [
-      "Colaboración en el análisis, desarrollo y documentación de software.",
-      "Atención de requerimientos mediante mesa de soporte técnico nivel I.",
-      "Levantamiento de procesos y coordinación con usuarios de distintas áreas.",
-      "Aplicación de metodologías ágiles y comunicación efectiva en equipo.",
-    ],
-  },
-  {
-    id: "portafolio-web",
-    name: "Portafolio Web Personal",
-    tagline: "Sitio profesional construido con Next.js",
-    description:
-      "Portafolio personal diseñado y desarrollado de punta a punta con Next.js, TypeScript y Tailwind CSS. Incluye un sistema de diseño en modo claro, componentes reutilizables, animaciones sutiles y una estructura de contenido fácil de mantener.",
-    category: "Full-Stack",
-    year: "2026",
-    role: "Diseño & desarrollo",
-    featured: true,
-    icon: LayoutDashboard,
-    accent: "violet",
-    stack: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "Framer Motion",
-      "shadcn/ui",
-      "Lucide",
-    ],
-    metrics: [
-      { value: "Next.js", label: "Framework" },
-      { value: "Light UI", label: "Sistema visual" },
-      { value: "Vercel", label: "Despliegue" },
-    ],
-    highlights: [
-      "Diseño de una identidad visual minimalista con acento índigo.",
-      "Componentes accesibles y reutilizables sobre Radix UI.",
-      "Animaciones de entrada y micro-interacciones con Framer Motion.",
-      "Contenido centralizado y tipado para editar proyectos fácilmente.",
-    ],
-    links: { repo: "https://github.com/ayzenndev" },
-  },
-  {
-    id: "api-tipo-iii",
-    name: "API Tipo III",
-    tagline: "Proyecto de asignatura I+E",
-    description:
-      "Proyecto académico enfocado en el diseño e implementación de una API, aplicando análisis de requerimientos, modelado de datos y buenas prácticas de desarrollo. El trabajo permitió conectar la teoría de ingeniería de software con una entrega funcional.",
-    category: "Académico",
-    year: "2024",
-    role: "Desarrollo académico",
-    icon: Braces,
-    accent: "emerald",
-    stack: ["JavaScript", "API REST", "MySQL", "Diseño de sistemas"],
-    metrics: [
-      { value: "API", label: "Tipo de proyecto" },
-      { value: "I+E", label: "Asignatura" },
-      { value: "2024", label: "Año" },
-    ],
-    highlights: [
-      "Diseño de endpoints y estructura de datos para el servicio.",
-      "Modelado y gestión de la base de datos relacional.",
-      "Documentación técnica y presentación de la solución.",
-      "Trabajo colaborativo bajo lineamientos académicos.",
-    ],
-  },
-  {
-    id: "especializacion-fullstack",
-    name: "Especialización Full Stack",
-    tagline: "Proyectos de formación en INACAP",
-    description:
-      "Conjunto de actividades y proyectos desarrollados durante la especialización Desarrollador Full Stack de INACAP. El programa cubrió desarrollo de aplicaciones, diseño y gestión de bases de datos, junto con buenas prácticas de trabajo en equipo.",
-    category: "Académico",
-    year: "2025",
-    role: "Formación",
-    icon: GraduationCap,
-    accent: "sky",
-    stack: [
-      "JavaScript",
-      "Python",
-      "MySQL",
-      "Diseño y Gestión de BD",
-      "Diseño Ágil de Sistemas",
-    ],
-    metrics: [
-      { value: "2025", label: "Año" },
-      { value: "Full-Stack", label: "Especialización" },
-      { value: "INACAP", label: "Institución" },
-    ],
-    highlights: [
-      "Desarrollo de aplicaciones básicas y ejercicios guiados.",
-      "Diseño y gestión de bases de datos relacionales.",
-      "Aplicación de metodologías ágiles en entregas de curso.",
-      "Fortalecimiento de habilidades transversales y trabajo en equipo.",
-    ],
-  },
-];
-
-export const filters = ["Todos", "Práctica", "Académico", "Full-Stack"] as const;
-
-export type Filter = (typeof filters)[number];
 
 export type StackCategory = {
   id: string;
   label: string;
   description: string;
+  icon: LucideIcon;
+  items: string[];
 };
 
 export const stackCategories: StackCategory[] = [
   {
-    id: "desarrollo",
-    label: "Desarrollo",
-    description: "Lenguajes y tecnologías para construir soluciones web.",
+    id: "frontend",
+    label: "Frontend",
+    description: "Interfaces modernas, accesibles y responsivas.",
+    icon: Code2,
+    items: [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Ant Design",
+      "Framer Motion",
+    ],
   },
   {
     id: "backend",
-    label: "Backend & datos",
-    description: "Lógica, APIs y persistencia de información.",
+    label: "Backend & Bases de Datos",
+    description: "Modelado de datos, APIs y persistencia.",
+    icon: Database,
+    items: [
+      "PostgreSQL",
+      "Prisma ORM",
+      "SQLite",
+      "SQL",
+      "Python",
+      "Java",
+    ],
   },
   {
-    id: "sistemas",
-    label: "Sistemas",
-    description: "Diseño, análisis y modelado de soluciones.",
-  },
-  {
-    id: "herramientas",
-    label: "Soporte",
-    description: "Atención de usuarios, documentación y herramientas.",
+    id: "datos",
+    label: "Datos & Herramientas",
+    description: "Análisis, reportes y flujo de trabajo diario.",
+    icon: BarChart3,
+    items: ["Power BI", "Pandas", "Excel", "Git", "VS Code"],
   },
 ];
 
-export type Tech = { name: string; detail: string };
+export const softSkills = [
+  "Trabajo en equipo",
+  "Resolución de problemas",
+  "Comunicación efectiva",
+  "Pensamiento analítico",
+  "Proactividad",
+  "Gestión de proyectos",
+];
 
-export const stack: Record<string, Tech[]> = {
-  desarrollo: [
-    { name: "JavaScript", detail: "Lenguaje principal" },
-    { name: "HTML & CSS", detail: "Interfaces web" },
-    { name: "React", detail: "En formación" },
-    { name: "Next.js", detail: "En formación" },
-    { name: "TypeScript", detail: "En formación" },
-    { name: "Tailwind CSS", detail: "En formación" },
-  ],
-  backend: [
-    { name: "Python", detail: "Automatización & datos" },
-    { name: "MySQL", detail: "Bases de datos" },
-    { name: "SQL", detail: "Consultas & modelado" },
-    { name: "APIs REST", detail: "Diseño de servicios" },
-    { name: "Diseño y Gestión de BD", detail: "Modelado relacional" },
-    { name: "Excel Avanzado", detail: "Análisis de datos" },
-  ],
-  sistemas: [
-    { name: "Diseño Ágil de Sistemas", detail: "Análisis & modelado" },
-    { name: "Ciclo de desarrollo", detail: "Análisis a entrega" },
-    { name: "Gestión de proyectos", detail: "Planificación & seguimiento" },
-    { name: "Documentación técnica", detail: "Procesos claros" },
-    { name: "Resolución de problemas", detail: "Pensamiento analítico" },
-    { name: "Metodologías ágiles", detail: "Entregas iterativas" },
-  ],
-  herramientas: [
-    { name: "Soporte Computacional", detail: "Soporte técnico" },
-    { name: "Mesa de Ayuda Nivel I", detail: "Atención de usuarios" },
-    { name: "Excel Avanzado", detail: "Reportes & procesos" },
-    { name: "Git & GitHub", detail: "En formación" },
-    { name: "Linux", detail: "En formación" },
-    { name: "Mac OS", detail: "Curso de programación" },
-  ],
-};
+export const languages = [
+  { name: "Español", level: "Nativo" },
+  { name: "Inglés", level: "Básico" },
+];
 
 export type ExperienceItem = {
   period: string;
@@ -249,66 +105,41 @@ export type ExperienceItem = {
 
 export const experience: ExperienceItem[] = [
   {
-    period: "Sep 2025 — Mar 2026",
-    role: "Práctica Profesional",
-    company: "Sector minero",
-    mode: "Práctica",
-    location: "Región de O'Higgins, Chile",
-    summary:
-      "Participación en el ciclo completo de desarrollo de software y gestión de proyectos para el sector minero, junto con soporte técnico nivel I a usuarios internos.",
-    bullets: [
-      "Colaboración en el análisis, desarrollo y documentación de soluciones de software.",
-      "Atención de requerimientos en mesa de soporte técnico nivel I.",
-      "Coordinación con distintos equipos para levantar procesos y necesidades.",
-      "Aplicación de comunicación efectiva, proactividad y pensamiento analítico.",
-    ],
-    stack: ["JavaScript", "Python", "MySQL", "Soporte TI", "Excel Avanzado"],
-  },
-  {
-    period: "Feb 2020 — Jul 2021",
-    role: "Administrativo de Despacho",
-    company: "Easy S.A.",
-    mode: "Jornada completa",
+    period: "2025 — 2026",
+    role: "Soporte TI",
+    company: "ST-Guerrero y Céspedes",
+    mode: "Experiencia laboral",
     location: "Rancagua, Chile",
     summary:
-      "Encargado de gestionar la atención al cliente y coordinar la entrega de productos de manera eficiente.",
+      "Soporte técnico a usuarios y resolución de incidencias diarias, combinando diagnóstico de red y desarrollo de lógica de control de procesos.",
     bullets: [
-      "Atención de clientes y resolución de consultas e incidencias.",
-      "Coordinación de entregas y seguimiento de pedidos.",
-      "Trabajo en equipo bajo altos estándares de servicio.",
-      "Uso de Excel y registros internos para el control de despachos.",
+      "Soporte técnico a usuarios y resolución de incidencias diarias.",
+      "Diagnóstico de conectividad de red y configuración de equipos.",
+      "Desarrollo de lógica de control de procesos según requerimientos internos.",
+      "Documentación de soluciones y seguimiento de casos hasta su cierre.",
     ],
-    stack: ["Atención al cliente", "Coordinación logística", "Excel"],
+    stack: ["Soporte TI", "Redes", "Automatización", "Excel"],
   },
   {
-    period: "Dic 2019 — Feb 2020",
-    role: "Trainee",
-    company: "McDonald's",
-    mode: "Part-time",
-    location: "Rancagua, Chile",
+    period: "Egreso 2026",
+    role: "Ingeniería en Informática",
+    company: "INACAP",
+    mode: "Formación profesional",
+    location: "Chile",
     summary:
-      "Experiencia inicial en atención al público y operación de local, fortaleciendo trabajo en equipo y comunicación.",
+      "Formación integral en arquitectura de software, desarrollo full-stack, bases de datos y gestión de proyectos TI.",
     bullets: [
-      "Atención al público y preparación de pedidos.",
-      "Colaboración con el equipo en horarios de alta demanda.",
-      "Cumplimiento de estándares de atención e higiene.",
+      "Arquitectura de software y diseño de sistemas.",
+      "Desarrollo full-stack de aplicaciones web.",
+      "Diseño, modelado y gestión de bases de datos.",
+      "Gestión de proyectos TI y trabajo colaborativo.",
     ],
-    stack: ["Atención al cliente", "Trabajo en equipo"],
-  },
-  {
-    period: "Dic 2018 — Feb 2019",
-    role: "Trainee",
-    company: "KFC",
-    mode: "Part-time",
-    location: "Rancagua, Chile",
-    summary:
-      "Primera experiencia laboral en atención al cliente y operación, con foco en responsabilidad y trabajo colaborativo.",
-    bullets: [
-      "Atención de clientes y apoyo en caja.",
-      "Preparación de productos y mantención del área de trabajo.",
-      "Trabajo coordinado con el equipo del local.",
+    stack: [
+      "Arquitectura",
+      "Full-Stack",
+      "Bases de Datos",
+      "Gestión de Proyectos",
     ],
-    stack: ["Atención al cliente", "Responsabilidad"],
   },
 ];
 
@@ -321,23 +152,16 @@ export type EducationItem = {
 
 export const education: EducationItem[] = [
   {
-    title: "Ingeniería en Informática",
-    institution: "INACAP",
-    period: "2025 — Presente",
-    detail:
-      "Estudiante en curso. Especializaciones obtenidas en 2025: Desarrollo de Aplicaciones Básicas y Desarrollador Full Stack.",
-  },
-  {
     title: "Técnico de Nivel Superior Analista Programador",
     institution: "INACAP",
     period: "2023 — 2024",
     detail: "Titulado.",
   },
   {
-    title: "Educación Básica y Media",
-    institution: "Instituto de Educación de Adultos San Andrés",
-    period: "2001 — 2018",
-    detail: "Enseñanza completa.",
+    title: "Especialización Desarrollador Full Stack",
+    institution: "INACAP",
+    period: "2025",
+    detail: "Desarrollo de aplicaciones, bases de datos y metodologías ágiles.",
   },
 ];
 
@@ -351,15 +175,9 @@ export const certifications = [
   {
     title: "Bootcamp Habilidades Transversales",
     issuer: "INACAP",
-    year: "Bootcamp",
+    year: "2025",
   },
-  { title: "Seminario Digitech", issuer: "INACAP", year: "Seminario" },
-  { title: "Curso Programación Mac OS", issuer: "Formación", year: "Curso" },
-];
-
-export const languages = [
-  { name: "Español", level: "Nativo" },
-  { name: "Inglés", level: "Básico" },
+  { title: "Seminario Digitech", issuer: "INACAP", year: "2025" },
 ];
 
 export const navLinks = [

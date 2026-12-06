@@ -25,9 +25,9 @@ export function Footer() {
               </span>
             </a>
             <p className="max-w-xs text-sm leading-relaxed text-slate-600">
-              Analista Programador y estudiante de Ingeniería en Informática.
-              Desarrollo web, datos y soporte técnico con foco en soluciones
-              prácticas.
+              Ingeniero en Informática y desarrollador Full-Stack. Construyo
+              aplicaciones web, sistemas de gestión y soluciones que integran
+              datos y procesos.
             </p>
             <span className="inline-flex items-center gap-2 rounded-full border border-emerald-100 bg-emerald-50 px-3 py-1 text-[11px] font-medium text-emerald-700">
               <span className="relative flex size-1.5">

@@ -1,74 +1,11 @@
 "use client";
 
-import { Braces, Database, Headphones, Sparkles, Workflow } from "lucide-react";
+import { Sparkles } from "lucide-react";
 
-import {
-  languages,
-  stack,
-  stackCategories,
-  type StackCategory,
-} from "@/content/data";
+import { languages, softSkills, stackCategories } from "@/content/data";
 import { Badge } from "@/components/ui/badge";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
-
-const categoryIcons: Record<string, typeof Braces> = {
-  desarrollo: Braces,
-  backend: Database,
-  sistemas: Workflow,
-  herramientas: Headphones,
-};
-
-const softSkills = [
-  "Trabajo en equipo",
-  "Resolución de problemas",
-  "Comunicación efectiva",
-  "Pensamiento analítico",
-  "Proactividad",
-  "Negociación e influencia",
-];
-
-function StackPanel({ category }: { category: StackCategory }) {
-  const Icon = categoryIcons[category.id] ?? Braces;
-
-  return (
-    <div className="flex flex-col gap-5">
-      <div className="flex items-start gap-3">
-        <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-indigo-100 bg-indigo-50 text-indigo-600">
-          <Icon className="size-5" />
-        </span>
-        <div className="flex flex-col gap-1">
-          <h3 className="text-sm font-semibold text-slate-900">
-            {category.label}
-          </h3>
-          <p className="text-sm leading-relaxed text-slate-500">
-            {category.description}
-          </p>
-        </div>
-      </div>
-
-      <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-        {stack[category.id]?.map((tech) => (
-          <div
-            key={tech.name}
-            className="group flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3.5 shadow-xs transition-all duration-200 hover:border-indigo-200 hover:shadow-sm"
-          >
-            <div className="flex flex-col gap-0.5">
-              <span className="text-sm font-medium text-slate-900">
-                {tech.name}
-              </span>
-              <span className="font-mono text-[10px] tracking-tight text-slate-500">
-                {tech.detail}
-              </span>
-            </div>
-            <span className="size-1.5 shrink-0 rounded-full bg-slate-300 transition-colors group-hover:bg-indigo-500" />
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
 
 export function Stack() {
   return (
@@ -86,7 +23,7 @@ export function Stack() {
           <SectionHeading
             eyebrow="// stack"
             title="Tecnologías y herramientas"
-            description="Las bases técnicas con las que trabajo día a día, complementadas con formación activa en el ecosistema full-stack."
+            description="Herramientas con las que construyo productos web, modelo datos y automatizo procesos, complementadas con análisis y visualización."
           >
             <Badge
               variant="outline"
@@ -98,33 +35,52 @@ export function Stack() {
           </SectionHeading>
         </Reveal>
 
-        <Reveal delay={0.08} className="mt-9">
-          <Tabs defaultValue="desarrollo" className="gap-8">
-            <TabsList className="w-full justify-start overflow-x-auto sm:w-fit">
-              {stackCategories.map((category) => {
-                const Icon = categoryIcons[category.id] ?? Braces;
-                return (
-                  <TabsTrigger
-                    key={category.id}
-                    value={category.id}
-                    className="flex-none gap-1.5 px-3"
-                  >
-                    <Icon className="size-3.5" />
-                    {category.label}
-                  </TabsTrigger>
-                );
-              })}
-            </TabsList>
+        <div className="mt-9 grid gap-5 md:grid-cols-3">
+          {stackCategories.map((category, index) => {
+            const Icon = category.icon;
 
-            {stackCategories.map((category) => (
-              <TabsContent key={category.id} value={category.id}>
-                <StackPanel category={category} />
-              </TabsContent>
-            ))}
-          </Tabs>
-        </Reveal>
+            return (
+              <Reveal
+                key={category.id}
+                delay={index * 0.06}
+                className="h-full"
+              >
+                <div className="group flex h-full flex-col gap-5 rounded-xl border border-slate-200 bg-white p-6 shadow-xs transition-all duration-200 hover:border-indigo-200 hover:shadow-sm">
+                  <div className="flex items-start gap-3">
+                    <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-indigo-100 bg-indigo-50 text-indigo-600">
+                      <Icon className="size-5" />
+                    </span>
+                    <div className="flex flex-col gap-1">
+                      <h3 className="text-sm font-semibold text-slate-900">
+                        {category.label}
+                      </h3>
+                      <p className="text-sm leading-relaxed text-slate-500">
+                        {category.description}
+                      </p>
+                    </div>
+                  </div>
 
-        <Reveal delay={0.12} className="mt-8">
+                  <div className="flex flex-wrap gap-1.5">
+                    {category.items.map((item) => (
+                      <span
+                        key={item}
+                        className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 font-mono text-[11px] text-slate-700 transition-colors group-hover:border-slate-300 group-hover:bg-white"
+                      >
+                        {item}
+                      </span>
+                    ))}
+                  </div>
+
+                  <span className="mt-auto border-t border-slate-100 pt-4 font-mono text-[10px] tracking-wide text-slate-400">
+                    {category.items.length} tecnologías
+                  </span>
+                </div>
+              </Reveal>
+            );
+          })}
+        </div>
+
+        <Reveal delay={0.12} className="mt-6">
           <div className="grid gap-6 rounded-xl border border-slate-200 bg-white p-6 shadow-xs md:grid-cols-[1.4fr_0.6fr] md:p-7">
             <div className="flex flex-col gap-3">
               <h3 className="font-mono text-[11px] tracking-[0.14em] text-slate-500 uppercase">

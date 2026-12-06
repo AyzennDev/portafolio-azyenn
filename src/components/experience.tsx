@@ -29,13 +29,13 @@ export function Experience() {
           <SectionHeading
             eyebrow="// trayectoria"
             title="Experiencia y formación"
-            description="Un recorrido por mis roles profesionales, mi formación técnica y las credenciales que respaldan mi trabajo."
+            description="Un recorrido por mi experiencia en soporte TI, mi formación en Ingeniería en Informática y las credenciales que complementan mi perfil."
           >
             <Badge
               variant="outline"
               className="hidden shrink-0 font-mono text-[11px] md:inline-flex"
             >
-              2018 — 2026
+              2025 — 2026
             </Badge>
           </SectionHeading>
         </Reveal>
@@ -137,7 +137,7 @@ export function Experience() {
                     <Award className="size-4" />
                   </span>
                   <h3 className="font-mono text-[11px] tracking-[0.14em] text-slate-500 uppercase">
-                    Cursos y seminarios
+                    Cursos y certificaciones
                   </h3>
                 </div>
                 <ul className="mt-5 flex flex-col divide-y divide-slate-100">
