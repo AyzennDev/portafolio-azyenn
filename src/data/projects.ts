@@ -6,8 +6,8 @@ export interface Project {
   category: ProjectCategory;
   description: string;
   stack: string[];
-  demoUrl: string;
-  repoUrl: string;
+  demoUrl?: string;
+  repoUrl?: string;
   image: string;
   year: string;
   role: string;
@@ -38,8 +38,6 @@ export const projects: Project[] = [
       "Ant Design",
       "Tailwind CSS",
     ],
-    demoUrl: "https://sitmed-demo.vercel.app",
-    repoUrl: "https://github.com/usuario/sitmed",
     image: "/projects/sitmed.svg",
     year: "2026",
     role: "Diseño & desarrollo full-stack",
@@ -72,7 +70,7 @@ export const projects: Project[] = [
       "Framer Motion",
     ],
     demoUrl: "https://valorant-cup-2026.vercel.app/#matches",
-    repoUrl: "https://github.com/usuario/valorant-tournament",
+    repoUrl: "https://github.com/AyzennDev/valorant-cup-2026",
     image: "/projects/valorant.svg",
     year: "2026",
     role: "Diseño & desarrollo frontend",
@@ -125,8 +123,6 @@ export const projects: Project[] = [
     description:
       "Aplicación de escritorio autónoma para punto de venta, control de stock en tiempo real y generación automatizada de reportes financieros y de inventario en Excel.",
     stack: ["Python", "Tkinter", "SQLite", "Pandas"],
-    demoUrl: "https://github.com/usuario/pos-cafeteria/releases",
-    repoUrl: "https://github.com/usuario/pos-cafeteria",
     image: "/projects/pos.svg",
     year: "2025",
     role: "Desarrollo de escritorio",

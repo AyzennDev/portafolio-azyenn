@@ -18,16 +18,16 @@ export const profile = {
   location: "Rancagua, Región de O'Higgins, Chile",
   availability: "Disponible para oportunidades laborales y proyectos",
   summary:
-    "Desarrollador Full-Stack con formación en Ingeniería en Informática, enfocado en construir aplicaciones web modernas, sistemas de gestión escalables y soluciones que integran datos y procesos.",
+    "Desarrollo aplicaciones web y sistemas de gestión que organizan datos y simplifican procesos. Integro interfaces, lógica de negocio y bases de datos para resolver necesidades concretas.",
   socials: {
     github: "https://github.com/AyzennDev",
     linkedin: "https://www.linkedin.com/in/sebastian-ponce-243799173",
   },
   cv: asset("/cv/sebastian-ponce-cv.pdf"),
   stats: [
-    { value: "2026", label: "Egreso de Ingeniería" },
-    { value: "4", label: "Proyectos destacados" },
-    { value: "Full-Stack", label: "Perfil de desarrollo" },
+    { value: "4", label: "proyectos seleccionados" },
+    { value: "2025—2026", label: "trayectoria profesional" },
+    { value: "INACAP", label: "formación superior" },
   ],
 };
 

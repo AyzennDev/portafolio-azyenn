@@ -4,7 +4,7 @@ import { GithubIcon, LinkedinIcon } from "@/components/icons";
 import { navLinks, profile } from "@/content/data";
 
 export function Footer() {
-  const year = 2026;
+  const year = new Date().getFullYear();
 
   return (
     <footer className="border-t border-slate-200 bg-slate-50/70">

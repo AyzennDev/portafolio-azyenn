@@ -13,7 +13,6 @@ import {
 
 import { GithubIcon, LinkedinIcon } from "@/components/icons";
 import { profile } from "@/content/data";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/reveal";
 
@@ -169,10 +168,6 @@ export function Contact() {
                       <ArrowUpRight className="size-3.5 text-slate-500" />
                     </a>
                   </Button>
-                  <Badge variant="success" className="ml-auto hidden sm:inline-flex">
-                    <span className="size-1.5 rounded-full bg-emerald-500" />
-                    Respuesta en 24—48 h
-                  </Badge>
                 </div>
               </div>
 
@@ -180,6 +175,10 @@ export function Contact() {
                 onSubmit={handleSubmit}
                 className="flex flex-col gap-4 rounded-xl border border-slate-200 bg-slate-50/70 p-5 sm:p-6"
               >
+                <p className="text-sm leading-relaxed text-slate-600">
+                  Completa el mensaje y se abrirá tu cliente de correo para
+                  que puedas revisarlo y enviarlo.
+                </p>
                 <div className="grid gap-4 sm:grid-cols-2">
                   <div className="flex flex-col gap-1.5">
                     <label
@@ -236,21 +235,19 @@ export function Contact() {
 
                 <Button type="submit" className="mt-1 w-full" size="lg">
                   <Send />
-                  Enviar mensaje
+                  Preparar correo
                 </Button>
 
                 {sent ? (
-                  <p className="flex items-start gap-1.5 text-xs leading-relaxed text-emerald-700">
+                  <p
+                    role="status"
+                    className="flex items-start gap-1.5 text-xs leading-relaxed text-emerald-700"
+                  >
                     <Check className="mt-0.5 size-3.5 shrink-0" />
-                    Se abrió tu cliente de correo. Si no ocurrió, escríbeme
+                    Si no se abrió tu cliente de correo, escríbeme
                     directamente a {profile.email}.
                   </p>
-                ) : (
-                  <p className="text-[11px] leading-relaxed text-slate-500">
-                    Este formulario abre tu cliente de correo con el mensaje
-                    listo para enviar.
-                  </p>
-                )}
+                ) : null}
               </form>
             </div>
           </div>

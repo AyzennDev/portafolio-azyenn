@@ -91,6 +91,7 @@ export function Navbar() {
               <a
                 key={link.href}
                 href={link.href}
+                aria-current={isActive ? "location" : undefined}
                 className={cn(
                   "relative rounded-lg px-3 py-2 text-sm font-medium transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
                   isActive
@@ -154,8 +155,14 @@ export function Navbar() {
                 <a
                   key={link.href}
                   href={link.href}
+                  aria-current={active === link.href ? "location" : undefined}
                   onClick={() => setOpen(false)}
-                  className="flex items-center justify-between rounded-lg px-3 py-2.5 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-50 hover:text-slate-900"
+                  className={cn(
+                    "flex items-center justify-between rounded-lg px-3 py-2.5 text-sm font-medium transition-colors hover:bg-slate-50 hover:text-slate-900",
+                    active === link.href
+                      ? "bg-slate-100 text-slate-900"
+                      : "text-slate-600",
+                  )}
                 >
                   {link.label}
                   <span className="font-mono text-[10px] text-slate-500">

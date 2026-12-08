@@ -67,14 +67,10 @@ function ProjectCard({
 
       <div className="flex flex-1 flex-col gap-4 p-6">
         <div className="flex flex-col gap-1.5">
-          <div className="flex items-start justify-between gap-3">
-            <h3 className="text-lg font-semibold tracking-tight text-slate-900">
-              {project.title}
-            </h3>
-            <span className="shrink-0 font-mono text-[10px] text-slate-500">
-              {project.role}
-            </span>
-          </div>
+          <h3 className="text-lg font-semibold tracking-tight text-slate-900">
+            {project.title}
+          </h3>
+          <p className="text-xs font-medium text-slate-600">{project.role}</p>
           <p className="line-clamp-3 text-sm leading-relaxed text-slate-500">
             {project.description}
           </p>
@@ -89,27 +85,48 @@ function ProjectCard({
         </div>
 
         <div className="mt-auto flex flex-col gap-2 border-t border-slate-100 pt-4">
-          <div className="grid grid-cols-2 gap-2">
-            <Button asChild size="sm">
-              <a href={project.demoUrl} target="_blank" rel="noreferrer">
-                <ExternalLink />
-                Visitar proyecto
-              </a>
-            </Button>
-            <Button asChild variant="outline" size="sm">
-              <a href={project.repoUrl} target="_blank" rel="noreferrer">
-                <GithubIcon />
-                Código
-              </a>
-            </Button>
-          </div>
+          {project.demoUrl || project.repoUrl ? (
+            <div
+              className={cn(
+                "grid gap-2",
+                project.demoUrl && project.repoUrl
+                  ? "grid-cols-2"
+                  : "grid-cols-1",
+              )}
+            >
+              {project.demoUrl ? (
+                <Button asChild size="sm">
+                  <a
+                    href={project.demoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <ExternalLink />
+                    Visitar proyecto
+                  </a>
+                </Button>
+              ) : null}
+              {project.repoUrl ? (
+                <Button asChild variant="outline" size="sm">
+                  <a
+                    href={project.repoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <GithubIcon />
+                    Código
+                  </a>
+                </Button>
+              ) : null}
+            </div>
+          ) : null}
           <Button
             variant="ghost"
             size="sm"
             onClick={() => onOpen(project)}
             className="w-full justify-between border border-slate-200 bg-slate-50/70 hover:bg-slate-100"
           >
-            Ver detalles
+            Ver caso de estudio
             <ArrowUpRight className="text-slate-400" />
           </Button>
         </div>
@@ -133,8 +150,8 @@ export function Projects() {
         <Reveal>
           <SectionHeading
             eyebrow="// proyectos"
-            title="Proyectos y experiencia práctica"
-            description="Una selección de aplicaciones web y de escritorio donde he aplicado desarrollo full-stack, bases de datos y soluciones orientadas a procesos."
+            title="Proyectos seleccionados"
+            description="Explora aplicaciones y sistemas en los que trabajé, cómo los construí y qué necesidades buscan resolver."
           >
             <Badge
               variant="outline"
@@ -201,12 +218,15 @@ export function Projects() {
               <DialogTitle className="mt-1 text-2xl">
                 {selected.title}
               </DialogTitle>
+              <p className="font-mono text-[10px] tracking-[0.14em] text-slate-500 uppercase">
+                Objetivo del proyecto
+              </p>
               <DialogDescription>{selected.description}</DialogDescription>
             </DialogHeader>
 
             <div className="flex flex-col gap-2">
               <h4 className="font-mono text-[11px] tracking-[0.14em] text-slate-500 uppercase">
-                Arquitectura
+                Enfoque técnico
               </h4>
               <p className="text-sm leading-relaxed text-slate-600">
                 {selected.architecture}
@@ -216,7 +236,7 @@ export function Projects() {
             <div className="grid gap-5 sm:grid-cols-2">
               <div className="flex flex-col gap-2.5">
                 <h4 className="font-mono text-[11px] tracking-[0.14em] text-slate-500 uppercase">
-                  Retos técnicos
+                  Retos del desarrollo
                 </h4>
                 <ul className="flex flex-col gap-2.5">
                   {selected.challenges.map((challenge) => (
@@ -266,20 +286,34 @@ export function Projects() {
               </div>
             </div>
 
-            <DialogFooter className="border-t border-slate-100 pt-5">
-              <Button asChild variant="outline">
-                <a href={selected.repoUrl} target="_blank" rel="noreferrer">
-                  <GithubIcon />
-                  Repositorio
-                </a>
-              </Button>
-              <Button asChild>
-                <a href={selected.demoUrl} target="_blank" rel="noreferrer">
-                  <ExternalLink />
-                  Visitar proyecto
-                </a>
-              </Button>
-            </DialogFooter>
+            {selected.repoUrl || selected.demoUrl ? (
+              <DialogFooter className="border-t border-slate-100 pt-5">
+                {selected.repoUrl ? (
+                  <Button asChild variant="outline">
+                    <a
+                      href={selected.repoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <GithubIcon />
+                      Ver código
+                    </a>
+                  </Button>
+                ) : null}
+                {selected.demoUrl ? (
+                  <Button asChild>
+                    <a
+                      href={selected.demoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <ExternalLink />
+                      Abrir demo
+                    </a>
+                  </Button>
+                ) : null}
+              </DialogFooter>
+            ) : null}
           </DialogContent>
         ) : null}
       </Dialog>

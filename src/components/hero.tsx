@@ -184,14 +184,14 @@ export function Hero() {
           >
             <Button asChild size="lg">
               <a href="#proyectos">
-                Ver proyectos
+                Explorar proyectos
                 <ArrowRight />
               </a>
             </Button>
             <Button asChild variant="outline" size="lg">
               <a href="#contacto">
                 <Mail />
-                Contactar
+                Hablemos
               </a>
             </Button>
             <div className="flex items-center gap-2 sm:ml-1">

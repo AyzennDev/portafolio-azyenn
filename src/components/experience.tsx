@@ -29,7 +29,7 @@ export function Experience() {
           <SectionHeading
             eyebrow="// trayectoria"
             title="Experiencia y formación"
-            description="Un recorrido por mi experiencia en soporte TI, mi formación en Ingeniería en Informática y las credenciales que complementan mi perfil."
+            description="Un recorrido por mi experiencia en soporte TI, formación profesional y certificaciones."
           >
             <Badge
               variant="outline"
