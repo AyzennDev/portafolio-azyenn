@@ -1,24 +1,24 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #0f172a;
-  --card: #ffffff;
-  --card-foreground: #0f172a;
-  --popover: #ffffff;
-  --popover-foreground: #0f172a;
-  --primary: #4f46e5;
+  --background: #f7f6f1;
+  --foreground: #14211e;
+  --card: #fffefa;
+  --card-foreground: #14211e;
+  --popover: #fffefa;
+  --popover-foreground: #14211e;
+  --primary: #245348;
   --primary-foreground: #ffffff;
-  --secondary: #f1f5f9;
-  --secondary-foreground: #0f172a;
-  --muted: #f8fafc;
-  --muted-foreground: #475569;
-  --accent: #eef2ff;
-  --accent-foreground: #312e81;
+  --secondary: #eceee6;
+  --secondary-foreground: #14211e;
+  --muted: #f0efe8;
+  --muted-foreground: #4b5c55;
+  --accent: #e8f0db;
+  --accent-foreground: #294d3f;
   --destructive: #dc2626;
-  --border: #e2e8f0;
-  --input: #e2e8f0;
-  --ring: #4f46e5;
+  --border: #dedfd5;
+  --input: #d7d9cf;
+  --ring: #416c58;
   --radius: 0.75rem;
 }
 
@@ -68,7 +68,7 @@ body {
 }
 
 ::selection {
-  background-color: color-mix(in srgb, var(--primary) 18%, white);
+  background-color: color-mix(in srgb, #c8ec7a 55%, white);
   color: var(--foreground);
 }
 

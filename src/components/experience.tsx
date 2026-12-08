@@ -41,17 +41,15 @@ export function Experience() {
         </Reveal>
 
         <div className="mt-10 grid gap-12 lg:grid-cols-[1.55fr_1fr] lg:gap-10">
-          <ol className="relative flex flex-col gap-9">
-            <span
-              aria-hidden
-              className="absolute top-2 bottom-2 left-[6px] w-px bg-slate-200"
-            />
-
+          <ol className="flex flex-col gap-10">
             {experience.map((item, index) => (
-              <li key={`${item.company}-${item.period}`} className="relative pl-8">
+              <li
+                key={`${item.company}-${item.period}`}
+                className="relative border-l border-[#cbd5c8] pl-7"
+              >
                 <span
                   aria-hidden
-                  className="absolute top-1 left-0 size-3.5 rounded-full border-2 border-white bg-indigo-500 ring-4 ring-indigo-50"
+                  className="absolute top-1 -left-[7px] size-3.5 rounded-full border-2 border-background bg-primary ring-4 ring-[#e8f0db]"
                 />
                 <Reveal delay={index * 0.05} y={14}>
                   <div className="flex flex-col gap-2">
@@ -65,7 +63,7 @@ export function Experience() {
                     <h3 className="mt-1 text-base font-semibold tracking-tight text-slate-900">
                       {item.role}
                     </h3>
-                    <p className="text-sm font-medium text-indigo-600">
+                    <p className="text-sm font-medium text-primary">
                       {item.company}
                     </p>
                     <p className="text-sm leading-relaxed text-slate-600">
@@ -97,9 +95,9 @@ export function Experience() {
 
           <div className="flex flex-col gap-5 lg:sticky lg:top-24 lg:self-start">
             <Reveal delay={0.05}>
-              <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-xs">
+              <div className="rounded-xl border border-[#dedfd5] bg-[#fffefa] p-6">
                 <div className="flex items-center gap-2.5">
-                  <span className="flex size-8 items-center justify-center rounded-lg bg-indigo-50 text-indigo-600">
+                  <span className="flex size-8 items-center justify-center rounded-lg bg-[#e8f0db] text-primary">
                     <GraduationCap className="size-4" />
                   </span>
                   <h3 className="font-mono text-[11px] tracking-[0.14em] text-slate-500 uppercase">
@@ -110,7 +108,7 @@ export function Experience() {
                   {education.map((item) => (
                     <li
                       key={item.title}
-                      className="flex flex-col gap-1 border-l border-slate-200 pl-4"
+                      className="flex flex-col gap-1 border-l border-[#d6d8cf] pl-4"
                     >
                       <span className="font-mono text-[10px] tracking-wide text-slate-500">
                         {item.period}
@@ -118,7 +116,7 @@ export function Experience() {
                       <span className="text-sm font-semibold leading-snug text-slate-900">
                         {item.title}
                       </span>
-                      <span className="text-xs font-medium text-indigo-600">
+                      <span className="text-xs font-medium text-primary">
                         {item.institution}
                       </span>
                       <span className="text-xs leading-relaxed text-slate-500">
@@ -131,9 +129,9 @@ export function Experience() {
             </Reveal>
 
             <Reveal delay={0.1}>
-              <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-xs">
+              <div className="rounded-xl border border-[#dedfd5] bg-[#fffefa] p-6">
                 <div className="flex items-center gap-2.5">
-                  <span className="flex size-8 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600">
+                  <span className="flex size-8 items-center justify-center rounded-lg bg-[#e8f0db] text-primary">
                     <Award className="size-4" />
                   </span>
                   <h3 className="font-mono text-[11px] tracking-[0.14em] text-slate-500 uppercase">
@@ -164,7 +162,7 @@ export function Experience() {
             </Reveal>
 
             <Reveal delay={0.15}>
-              <div className="rounded-xl border border-indigo-100 bg-indigo-50/70 p-6">
+              <div className="rounded-xl border border-[#d1ddc8] bg-[#e8f0db] p-6">
                 <h3 className="text-sm font-semibold text-slate-900">
                   ¿Revisando mi perfil?
                 </h3>

@@ -58,8 +58,8 @@ export function Navbar() {
       className={cn(
         "sticky top-0 z-50 border-b backdrop-blur-md transition-all duration-300",
         scrolled
-          ? "border-slate-200/80 bg-white/85 shadow-[0_1px_0_0_rgba(15,23,42,0.02)]"
-          : "border-transparent bg-white/60",
+          ? "border-[#dedfd5]/80 bg-[#f7f6f1]/90 shadow-[0_1px_0_0_rgba(20,33,30,0.04)]"
+          : "border-transparent bg-[#f7f6f1]/70",
       )}
     >
       <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
@@ -68,7 +68,7 @@ export function Navbar() {
           className="group flex items-center gap-2.5 rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
           aria-label={`${profile.name} — Inicio`}
         >
-          <span className="flex size-9 items-center justify-center rounded-lg bg-primary font-mono text-[13px] font-semibold text-white shadow-sm shadow-indigo-600/20 transition-transform duration-300 group-hover:-rotate-3">
+          <span className="flex size-9 items-center justify-center rounded-lg bg-primary font-mono text-[13px] font-semibold text-white shadow-sm shadow-[#14211e]/20 transition-transform duration-300 group-hover:-rotate-3">
             SP
           </span>
           <span className="flex flex-col leading-none">
@@ -102,7 +102,7 @@ export function Navbar() {
                 {isActive ? (
                   <motion.span
                     layoutId="nav-active"
-                    className="absolute inset-0 rounded-lg bg-slate-100"
+                    className="absolute inset-0 rounded-lg bg-[#e8f0db]"
                     transition={{ type: "spring", stiffness: 380, damping: 32 }}
                   />
                 ) : null}
@@ -136,7 +136,7 @@ export function Navbar() {
       <motion.div
         aria-hidden
         style={{ scaleX: progress }}
-        className="absolute inset-x-0 bottom-0 h-[2px] origin-left bg-gradient-to-r from-indigo-500 to-sky-400"
+        className="absolute inset-x-0 bottom-0 h-[2px] origin-left bg-gradient-to-r from-lime-400 to-emerald-800"
       />
 
       <AnimatePresence>
@@ -148,7 +148,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.22, ease: "easeOut" }}
-            className="overflow-hidden border-t border-slate-200/80 bg-white/95 backdrop-blur-md md:hidden"
+            className="overflow-hidden border-t border-[#dedfd5]/80 bg-[#f7f6f1]/95 backdrop-blur-md md:hidden"
           >
             <div className="mx-auto flex w-full max-w-6xl flex-col gap-1 px-4 py-4 sm:px-6">
               {navLinks.map((link) => (

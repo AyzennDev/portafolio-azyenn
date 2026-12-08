@@ -30,9 +30,11 @@ import { SectionHeading } from "@/components/section-heading";
 function ProjectCard({
   project,
   onOpen,
+  featured = false,
 }: {
   project: Project;
   onOpen: (project: Project) => void;
+  featured?: boolean;
 }) {
   return (
     <motion.article
@@ -41,9 +43,17 @@ function ProjectCard({
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, scale: 0.98 }}
       transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-      className="group relative flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-slate-300 hover:shadow-lg hover:shadow-slate-900/5"
+      className={cn(
+        "group relative flex flex-col overflow-hidden rounded-2xl border border-[#dedfd5] bg-[#fffefa] shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#c5d0bd] hover:shadow-xl hover:shadow-[#14211e]/[0.08]",
+        featured && "md:col-span-2 md:grid md:grid-cols-[1.08fr_0.92fr]",
+      )}
     >
-      <div className="relative aspect-video overflow-hidden border-b border-slate-200 bg-slate-100">
+      <div
+        className={cn(
+          "relative aspect-video overflow-hidden border-b border-[#dedfd5] bg-[#e8e8df]",
+          featured && "md:aspect-auto md:min-h-[340px] md:border-r md:border-b-0",
+        )}
+      >
         <Image
           src={asset(project.image)}
           alt={`Vista previa de ${project.title}`}
@@ -53,19 +63,31 @@ function ProjectCard({
           className="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
         />
         <div className="absolute inset-x-0 top-0 flex items-start justify-between gap-2 p-3">
-          <Badge
-            variant="outline"
-            className="border-white/70 bg-white/85 text-[11px] font-medium backdrop-blur"
-          >
-            {project.category}
-          </Badge>
+          <div className="flex flex-wrap gap-1.5">
+            <Badge
+              variant="outline"
+              className="border-white/70 bg-white/90 text-[11px] font-medium backdrop-blur"
+            >
+              {project.category}
+            </Badge>
+            {featured ? (
+              <Badge className="border-[#d7e7b5] bg-[#e6f4c9] text-[#315d49]">
+                Proyecto destacado
+              </Badge>
+            ) : null}
+          </div>
           <span className="rounded-md bg-slate-950/60 px-2 py-1 font-mono text-[10px] text-white backdrop-blur">
             {project.year}
           </span>
         </div>
       </div>
 
-      <div className="flex flex-1 flex-col gap-4 p-6">
+      <div
+        className={cn(
+          "flex flex-1 flex-col gap-4 p-6",
+          featured && "md:justify-center md:p-8 lg:p-10",
+        )}
+      >
         <div className="flex flex-col gap-1.5">
           <h3 className="text-lg font-semibold tracking-tight text-slate-900">
             {project.title}
@@ -124,7 +146,7 @@ function ProjectCard({
             variant="ghost"
             size="sm"
             onClick={() => onOpen(project)}
-            className="w-full justify-between border border-slate-200 bg-slate-50/70 hover:bg-slate-100"
+            className="w-full justify-between border border-[#dedfd5] bg-[#f2f1e9] hover:bg-[#eae9df]"
           >
             Ver caso de estudio
             <ArrowUpRight className="text-slate-400" />
@@ -143,6 +165,12 @@ export function Projects() {
     filter === "Todos"
       ? projects
       : projects.filter((project) => project.category === filter);
+  const featuredProject = filtered.find(
+    (project) => project.id === "valorant-tournament",
+  );
+  const remainingProjects = filtered.filter(
+    (project) => project.id !== featuredProject?.id,
+  );
 
   return (
     <section id="proyectos" className="scroll-mt-24 py-20 md:py-28">
@@ -166,7 +194,7 @@ export function Projects() {
           <div
             role="group"
             aria-label="Filtrar proyectos por categoría"
-            className="flex w-fit max-w-full items-center gap-1 overflow-x-auto rounded-xl border border-slate-200 bg-slate-50 p-1"
+            className="flex w-fit max-w-full items-center gap-1 overflow-x-auto rounded-xl border border-[#dedfd5] bg-[#eeede5] p-1"
           >
             {projectFilters.map((item) => (
               <button
@@ -177,8 +205,8 @@ export function Projects() {
                 className={cn(
                   "h-9 rounded-lg px-3.5 text-sm font-medium whitespace-nowrap transition-all",
                   filter === item
-                    ? "bg-white text-slate-900 shadow-sm ring-1 ring-slate-200"
-                    : "text-slate-600 hover:text-slate-900",
+                    ? "bg-primary text-white shadow-sm"
+                    : "text-slate-600 hover:bg-white/70 hover:text-slate-900",
                 )}
               >
                 {item}
@@ -187,9 +215,23 @@ export function Projects() {
           </div>
         </Reveal>
 
-        <motion.div layout className="mt-7 grid gap-6 md:grid-cols-2">
+        <motion.div
+          layout
+          className={cn(
+            "mt-7 grid gap-6 md:grid-cols-2",
+            filtered.length === 1 && "md:grid-cols-1",
+          )}
+        >
           <AnimatePresence mode="popLayout">
-            {filtered.map((project) => (
+            {featuredProject ? (
+              <ProjectCard
+                key={featuredProject.id}
+                project={featuredProject}
+                onOpen={setSelected}
+                featured
+              />
+            ) : null}
+            {remainingProjects.map((project) => (
               <ProjectCard
                 key={project.id}
                 project={project}

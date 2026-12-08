@@ -22,9 +22,9 @@ const codeLines = [
     n: "2",
     content: (
       <>
-        <span className="text-indigo-600">const</span>{" "}
-        <span className="text-sky-700">perfil</span>{" "}
-        <span className="text-slate-500">=</span>{" "}
+        <span className="text-lime-300">const</span>{" "}
+        <span className="text-cyan-300">perfil</span>{" "}
+        <span className="text-slate-400">=</span>{" "}
         <span className="text-slate-500">{"{"}</span>
       </>
     ),
@@ -33,9 +33,9 @@ const codeLines = [
     n: "3",
     content: (
       <>
-        <span className="pl-4 text-slate-500">nombre</span>
+        <span className="pl-4 text-slate-300">nombre</span>
         <span className="text-slate-500">:</span>{" "}
-        <span className="text-emerald-700">&quot;Sebastián Ponce&quot;</span>
+        <span className="text-emerald-300">&quot;Sebastián Ponce&quot;</span>
         <span className="text-slate-500">,</span>
       </>
     ),
@@ -44,9 +44,9 @@ const codeLines = [
     n: "4",
     content: (
       <>
-        <span className="pl-4 text-slate-500">rol</span>
+        <span className="pl-4 text-slate-300">rol</span>
         <span className="text-slate-500">:</span>{" "}
-        <span className="text-emerald-700">&quot;Full-Stack&quot;</span>
+        <span className="text-emerald-300">&quot;Full-Stack&quot;</span>
         <span className="text-slate-500">,</span>
       </>
     ),
@@ -55,15 +55,15 @@ const codeLines = [
     n: "5",
     content: (
       <>
-        <span className="pl-4 text-slate-500">foco</span>
+        <span className="pl-4 text-slate-300">foco</span>
         <span className="text-slate-500">:</span>{" "}
-        <span className="text-slate-500">[</span>
-        <span className="text-emerald-700">&quot;web&quot;</span>
+        <span className="text-slate-400">[</span>
+        <span className="text-emerald-300">&quot;web&quot;</span>
         <span className="text-slate-500">, </span>
-        <span className="text-emerald-700">&quot;datos&quot;</span>
+        <span className="text-emerald-300">&quot;datos&quot;</span>
         <span className="text-slate-500">, </span>
-        <span className="text-emerald-700">&quot;procesos&quot;</span>
-        <span className="text-slate-500">]</span>
+        <span className="text-emerald-300">&quot;procesos&quot;</span>
+        <span className="text-slate-400">]</span>
         <span className="text-slate-500">,</span>
       </>
     ),
@@ -72,9 +72,9 @@ const codeLines = [
     n: "6",
     content: (
       <>
-        <span className="pl-4 text-slate-500">disponible</span>
+        <span className="pl-4 text-slate-300">disponible</span>
         <span className="text-slate-500">:</span>{" "}
-        <span className="text-amber-700">true</span>
+        <span className="text-lime-300">true</span>
         <span className="text-slate-500">,</span>
       </>
     ),
@@ -105,12 +105,12 @@ export function Hero() {
     <section id="inicio" className="relative overflow-hidden">
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         <div className="bg-grid mask-fade-b absolute inset-0" />
-        <div className="absolute -top-40 -right-20 h-[460px] w-[460px] rounded-full bg-indigo-500/10 blur-3xl" />
-        <div className="absolute top-48 -left-32 h-80 w-80 rounded-full bg-sky-400/10 blur-3xl" />
-        <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-white to-transparent" />
+        <div className="absolute -top-40 -right-20 h-[460px] w-[460px] rounded-full bg-lime-400/15 blur-3xl" />
+        <div className="absolute top-48 -left-32 h-80 w-80 rounded-full bg-emerald-700/8 blur-3xl" />
+        <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-background to-transparent" />
       </div>
 
-      <div className="mx-auto grid w-full max-w-6xl items-center gap-16 px-4 pt-16 pb-20 sm:px-6 md:pt-24 md:pb-28 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
+      <div className="mx-auto grid w-full max-w-6xl items-center gap-16 px-4 pt-16 pb-20 sm:px-6 md:pt-24 md:pb-28 lg:grid-cols-[0.94fr_1.06fr] lg:gap-16">
         <div className="flex flex-col items-start">
           <motion.div
             initial={reduceMotion ? false : { opacity: 0, y: 12 }}
@@ -132,7 +132,7 @@ export function Hero() {
               variant="mono"
               className="gap-1.5 rounded-full bg-white/70 px-3 py-1.5 backdrop-blur"
             >
-              <GraduationCap className="size-3 text-indigo-500" />
+              <GraduationCap className="size-3 text-primary" />
               {profile.status}
             </Badge>
           </motion.div>
@@ -153,7 +153,7 @@ export function Hero() {
                   aria-hidden
                   viewBox="0 0 220 12"
                   fill="none"
-                  className="absolute -bottom-1 left-0 h-2.5 w-full text-indigo-300"
+                  className="absolute -bottom-1 left-0 h-2.5 w-full text-lime-500"
                   preserveAspectRatio="none"
                 >
                   <path
@@ -241,37 +241,38 @@ export function Hero() {
           initial={reduceMotion ? false : { opacity: 0, y: 24, scale: 0.98 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           transition={{ duration: 0.7, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-          className="relative mx-auto w-full max-w-md lg:max-w-none"
+          className="relative mx-auto w-full max-w-lg lg:max-w-none"
         >
           <div
             aria-hidden
             className="bg-dots absolute -inset-6 -z-10 rounded-3xl opacity-60 [mask-image:radial-gradient(ellipse_at_center,black,transparent_70%)]"
           />
 
-          <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_20px_60px_-20px_rgba(15,23,42,0.18)]">
-            <div className="flex items-center justify-between border-b border-slate-200 bg-slate-50/80 px-4 py-3">
+          <div className="relative overflow-hidden rounded-2xl border border-[#263b33] bg-[#111c18] shadow-[0_28px_80px_-28px_rgba(17,28,24,0.5)]">
+            <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-lime-300 via-emerald-400 to-transparent" />
+            <div className="flex items-center justify-between border-b border-white/10 bg-white/[0.03] px-5 py-4">
               <div className="flex items-center gap-1.5">
                 <span className="size-2.5 rounded-full bg-rose-400/80" />
                 <span className="size-2.5 rounded-full bg-amber-400/80" />
                 <span className="size-2.5 rounded-full bg-emerald-400/80" />
               </div>
-              <span className="font-mono text-[11px] text-slate-500">
+              <span className="font-mono text-[11px] text-slate-300">
                 perfil.ts
               </span>
-              <span className="rounded border border-slate-200 bg-white px-1.5 py-0.5 font-mono text-[10px] text-slate-500">
+              <span className="rounded border border-white/15 bg-white/5 px-1.5 py-0.5 font-mono text-[10px] text-slate-400">
                 TS
               </span>
             </div>
 
-            <div className="overflow-x-auto px-4 py-5 sm:px-5">
+            <div className="overflow-x-auto px-5 py-7 sm:px-7">
               <pre
                 aria-hidden
-                className="font-mono text-[12.5px] leading-7 whitespace-pre"
+                className="font-mono text-[13px] leading-8 whitespace-pre"
               >
                 <code>
                   {codeLines.map((line) => (
                     <span key={line.n} className="flex">
-                      <span className="w-6 shrink-0 text-right text-slate-300 select-none">
+                      <span className="w-6 shrink-0 text-right text-slate-600 select-none">
                         {line.n}
                       </span>
                       <span className="pl-4">{line.content}</span>
@@ -281,12 +282,12 @@ export function Hero() {
               </pre>
             </div>
 
-            <div className="flex items-center justify-between gap-3 border-t border-slate-200 bg-slate-50/60 px-4 py-3">
-              <span className="inline-flex items-center gap-1.5 font-mono text-[11px] text-slate-500">
-                <Sparkles className="size-3 text-indigo-500" />
+            <div className="flex items-center justify-between gap-3 border-t border-white/10 bg-white/[0.03] px-5 py-4">
+              <span className="inline-flex items-center gap-1.5 font-mono text-[11px] text-slate-300">
+                <Sparkles className="size-3 text-lime-300" />
                 open to work
               </span>
-              <span className="inline-flex items-center gap-1 font-mono text-[11px] text-slate-500">
+              <span className="inline-flex items-center gap-1 font-mono text-[11px] text-slate-300">
                 <MapPin className="size-3" />
                 {profile.location}
               </span>
@@ -295,9 +296,9 @@ export function Hero() {
 
           <motion.div
             animate={float(6)}
-            className="absolute -top-5 -right-3 hidden items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 shadow-lg shadow-slate-900/5 sm:flex"
+            className="absolute -top-5 -right-3 hidden items-center gap-2 rounded-xl border border-[#d9dfd4] bg-[#fffefa] px-3 py-2 shadow-lg shadow-slate-900/5 sm:flex"
           >
-            <span className="flex size-7 items-center justify-center rounded-lg bg-indigo-50 text-indigo-600">
+            <span className="flex size-7 items-center justify-center rounded-lg bg-[#edf4df] text-primary">
               <PanelsTopLeft className="size-4" />
             </span>
             <div className="flex flex-col leading-tight">
@@ -312,9 +313,9 @@ export function Hero() {
 
           <motion.div
             animate={float(7, 0.8)}
-            className="absolute -bottom-5 -left-3 hidden items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 shadow-lg shadow-slate-900/5 sm:flex"
+            className="absolute -bottom-5 -left-3 hidden items-center gap-2 rounded-xl border border-[#d9dfd4] bg-[#fffefa] px-3 py-2 shadow-lg shadow-slate-900/5 sm:flex"
           >
-            <span className="flex size-7 items-center justify-center rounded-lg bg-emerald-50 text-emerald-700">
+            <span className="flex size-7 items-center justify-center rounded-lg bg-[#edf4df] text-primary">
               <Database className="size-4" />
             </span>
             <div className="flex flex-col leading-tight">

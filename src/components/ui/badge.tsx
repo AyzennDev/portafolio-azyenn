@@ -12,11 +12,11 @@ const badgeVariants = cva(
         secondary:
           "border-transparent bg-secondary text-secondary-foreground",
         outline: "border-border bg-background text-slate-600",
-        accent: "border-indigo-100 bg-indigo-50 text-indigo-700",
+        accent: "border-[#d3dfca] bg-[#edf4df] text-[#315d49]",
         success: "border-emerald-100 bg-emerald-50 text-emerald-700",
         mono: "border-border bg-white font-mono text-[11px] tracking-tight text-slate-600",
         monoAccent:
-          "border-indigo-100 bg-indigo-50/70 font-mono text-[11px] tracking-tight text-indigo-700",
+          "border-[#d3dfca] bg-[#edf4df] font-mono text-[11px] tracking-tight text-[#315d49]",
       },
     },
     defaultVariants: {

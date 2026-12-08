@@ -7,12 +7,12 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-slate-200 bg-slate-50/70">
+    <footer className="border-t border-[#dedfd5] bg-[#efeee6]">
       <div className="mx-auto w-full max-w-6xl px-4 py-12 sm:px-6">
         <div className="grid gap-10 md:grid-cols-[1.5fr_1fr_1fr]">
           <div className="flex flex-col items-start gap-4">
             <a href="#inicio" className="flex items-center gap-2.5">
-              <span className="flex size-9 items-center justify-center rounded-lg bg-primary font-mono text-[13px] font-semibold text-white shadow-sm shadow-indigo-600/20">
+              <span className="flex size-9 items-center justify-center rounded-lg bg-primary font-mono text-[13px] font-semibold text-white shadow-sm shadow-[#14211e]/20">
                 SP
               </span>
               <span className="flex flex-col leading-none">
@@ -47,7 +47,7 @@ export function Footer() {
                 <a
                   key={link.href}
                   href={link.href}
-                  className="w-fit text-sm text-slate-600 transition-colors hover:text-indigo-600"
+                  className="w-fit text-sm text-slate-600 transition-colors hover:text-primary"
                 >
                   {link.label}
                 </a>
@@ -55,7 +55,7 @@ export function Footer() {
               <a
                 href={profile.cv}
                 download
-                className="w-fit text-sm text-slate-600 transition-colors hover:text-indigo-600"
+                className="w-fit text-sm text-slate-600 transition-colors hover:text-primary"
               >
                 Descargar CV
               </a>
@@ -69,7 +69,7 @@ export function Footer() {
             <div className="flex flex-col gap-2 text-sm text-slate-600">
               <a
                 href={`mailto:${profile.email}`}
-                className="inline-flex items-center gap-2 transition-colors hover:text-indigo-600"
+                className="inline-flex items-center gap-2 transition-colors hover:text-primary"
               >
                 <Mail className="size-3.5 text-slate-500" />
                 {profile.email}
@@ -85,7 +85,7 @@ export function Footer() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="GitHub"
-                className="flex size-9 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-500 transition-colors hover:border-indigo-200 hover:text-indigo-600"
+                className="flex size-9 items-center justify-center rounded-lg border border-[#dedfd5] bg-[#fffefa] text-slate-500 transition-colors hover:border-[#bdcdb4] hover:text-primary"
               >
                 <GithubIcon className="size-4" />
               </a>
@@ -94,7 +94,7 @@ export function Footer() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="LinkedIn"
-                className="flex size-9 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-500 transition-colors hover:border-indigo-200 hover:text-indigo-600"
+                className="flex size-9 items-center justify-center rounded-lg border border-[#dedfd5] bg-[#fffefa] text-slate-500 transition-colors hover:border-[#bdcdb4] hover:text-primary"
               >
                 <LinkedinIcon className="size-4" />
               </a>
@@ -102,7 +102,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-slate-200 pt-6 sm:flex-row sm:items-center">
+        <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-[#dedfd5] pt-6 sm:flex-row sm:items-center">
           <p className="text-xs text-slate-500">
             © {year} {profile.name}. Todos los derechos reservados.
           </p>
@@ -111,7 +111,7 @@ export function Footer() {
           </p>
           <a
             href="#inicio"
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 transition-colors hover:text-indigo-600"
+            className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 transition-colors hover:text-primary"
           >
             Volver arriba
             <ArrowUp className="size-3.5" />

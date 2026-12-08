@@ -52,39 +52,39 @@ export function Contact() {
       className="relative scroll-mt-24 overflow-hidden py-20 md:py-28"
     >
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute -top-20 left-1/2 h-72 w-[36rem] -translate-x-1/2 rounded-full bg-indigo-500/8 blur-3xl" />
+        <div className="absolute -top-20 left-1/2 h-72 w-[36rem] -translate-x-1/2 rounded-full bg-lime-500/10 blur-3xl" />
       </div>
 
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
         <Reveal>
-          <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_24px_70px_-40px_rgba(15,23,42,0.35)]">
+          <div className="overflow-hidden rounded-2xl border border-[#263b33] bg-[#14211e] shadow-[0_28px_90px_-40px_rgba(17,28,24,0.55)]">
             <div className="grid gap-10 p-7 sm:p-9 lg:grid-cols-[1fr_1fr] lg:gap-14 lg:p-12">
               <div className="flex flex-col">
-                <span className="inline-flex items-center gap-2 font-mono text-[11px] font-medium tracking-[0.18em] text-indigo-600 uppercase">
-                  <span className="size-1.5 rounded-full bg-indigo-500" />
+                <span className="inline-flex items-center gap-2 font-mono text-[11px] font-medium tracking-[0.18em] text-lime-300 uppercase">
+                  <span className="size-1.5 rounded-full bg-lime-300" />
                   {"// contacto"}
                 </span>
-                <h2 className="mt-4 text-3xl font-semibold tracking-tight text-slate-900 text-balance sm:text-4xl">
+                <h2 className="mt-4 text-3xl font-semibold tracking-tight text-white text-balance sm:text-4xl">
                   ¿Conversamos sobre tu próximo proyecto?
                 </h2>
-                <p className="mt-3 max-w-md text-[15px] leading-relaxed text-slate-600">
+                <p className="mt-3 max-w-md text-[15px] leading-relaxed text-slate-300">
                   Estoy disponible para oportunidades laborales y proyectos.
                   Escríbeme y te responderé a la brevedad.
                 </p>
 
                 <div className="mt-8 flex flex-col gap-3">
-                  <div className="flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50/60 px-4 py-3">
+                  <div className="flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-white/[0.05] px-4 py-3">
                     <div className="flex items-center gap-3">
-                      <span className="flex size-9 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-white text-indigo-600">
+                      <span className="flex size-9 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-white/[0.08] text-lime-300">
                         <Mail className="size-4" />
                       </span>
                       <div className="flex flex-col">
-                        <span className="font-mono text-[10px] tracking-wide text-slate-500 uppercase">
+                        <span className="font-mono text-[10px] tracking-wide text-slate-400 uppercase">
                           Email
                         </span>
                         <a
                           href={`mailto:${profile.email}`}
-                          className="text-sm font-medium text-slate-800 transition-colors hover:text-indigo-600"
+                          className="text-sm font-medium text-white transition-colors hover:text-lime-300"
                         >
                           {profile.email}
                         </a>
@@ -114,30 +114,30 @@ export function Contact() {
                   <div className="grid gap-3 sm:grid-cols-2">
                     <a
                       href={`tel:${profile.phone.replace(/\s+/g, "")}`}
-                      className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 transition-colors hover:border-indigo-200 hover:bg-indigo-50/40"
+                      className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.05] px-4 py-3 transition-colors hover:border-lime-300/40 hover:bg-white/[0.08]"
                     >
-                      <span className="flex size-9 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-indigo-600">
+                      <span className="flex size-9 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-white/[0.08] text-lime-300">
                         <Phone className="size-4" />
                       </span>
                       <div className="flex flex-col">
-                        <span className="font-mono text-[10px] tracking-wide text-slate-500 uppercase">
+                        <span className="font-mono text-[10px] tracking-wide text-slate-400 uppercase">
                           Teléfono
                         </span>
-                        <span className="text-sm font-medium text-slate-800">
+                        <span className="text-sm font-medium text-white">
                           {profile.phone}
                         </span>
                       </div>
                     </a>
 
-                    <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3">
-                      <span className="flex size-9 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-indigo-600">
+                    <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.05] px-4 py-3">
+                      <span className="flex size-9 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-white/[0.08] text-lime-300">
                         <MapPin className="size-4" />
                       </span>
                       <div className="flex flex-col">
-                        <span className="font-mono text-[10px] tracking-wide text-slate-500 uppercase">
+                        <span className="font-mono text-[10px] tracking-wide text-slate-400 uppercase">
                           Ubicación
                         </span>
-                        <span className="text-sm font-medium text-slate-800">
+                        <span className="text-sm font-medium text-white">
                           Rancagua, Chile
                         </span>
                       </div>
@@ -173,7 +173,7 @@ export function Contact() {
 
               <form
                 onSubmit={handleSubmit}
-                className="flex flex-col gap-4 rounded-xl border border-slate-200 bg-slate-50/70 p-5 sm:p-6"
+                className="flex flex-col gap-4 rounded-xl border border-white/10 bg-[#f7f6f1] p-5 sm:p-6"
               >
                 <p className="text-sm leading-relaxed text-slate-600">
                   Completa el mensaje y se abrirá tu cliente de correo para
@@ -194,7 +194,7 @@ export function Contact() {
                       required
                       autoComplete="name"
                       placeholder="Tu nombre"
-                      className="h-10 rounded-lg border border-slate-200 bg-white px-3 text-sm text-slate-900 shadow-xs transition-colors outline-none placeholder:text-slate-500 focus:border-indigo-300 focus:ring-2 focus:ring-indigo-500/20"
+                      className="h-10 rounded-lg border border-slate-200 bg-white px-3 text-sm text-slate-900 shadow-xs transition-colors outline-none placeholder:text-slate-500 focus:border-primary focus:ring-2 focus:ring-primary/20"
                     />
                   </div>
                   <div className="flex flex-col gap-1.5">
@@ -211,7 +211,7 @@ export function Contact() {
                       required
                       autoComplete="email"
                       placeholder="tu@email.com"
-                      className="h-10 rounded-lg border border-slate-200 bg-white px-3 text-sm text-slate-900 shadow-xs transition-colors outline-none placeholder:text-slate-500 focus:border-indigo-300 focus:ring-2 focus:ring-indigo-500/20"
+                      className="h-10 rounded-lg border border-slate-200 bg-white px-3 text-sm text-slate-900 shadow-xs transition-colors outline-none placeholder:text-slate-500 focus:border-primary focus:ring-2 focus:ring-primary/20"
                     />
                   </div>
                 </div>
@@ -229,7 +229,7 @@ export function Contact() {
                     required
                     rows={5}
                     placeholder="Cuéntame sobre la oportunidad o proyecto..."
-                    className="resize-none rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-sm leading-relaxed text-slate-900 shadow-xs transition-colors outline-none placeholder:text-slate-500 focus:border-indigo-300 focus:ring-2 focus:ring-indigo-500/20"
+                    className="resize-none rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-sm leading-relaxed text-slate-900 shadow-xs transition-colors outline-none placeholder:text-slate-500 focus:border-primary focus:ring-2 focus:ring-primary/20"
                   />
                 </div>
 

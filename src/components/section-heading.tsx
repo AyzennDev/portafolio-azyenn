@@ -27,8 +27,8 @@ export function SectionHeading({
         className,
       )}
     >
-      <span className="inline-flex items-center gap-2 font-mono text-[11px] font-medium tracking-[0.18em] text-indigo-600 uppercase">
-        <span className="size-1.5 rounded-full bg-indigo-500" />
+      <span className="inline-flex items-center gap-2 font-mono text-[11px] font-medium tracking-[0.18em] text-primary uppercase">
+        <span className="size-1.5 rounded-full bg-lime-500" />
         {eyebrow}
       </span>
       <div
@@ -43,7 +43,7 @@ export function SectionHeading({
             align === "center" && "items-center",
           )}
         >
-          <h2 className="max-w-2xl text-3xl font-semibold tracking-tight text-slate-900 text-balance sm:text-4xl">
+          <h2 className="max-w-3xl text-4xl font-semibold tracking-tight text-slate-900 text-balance sm:text-5xl">
             {title}
           </h2>
           {description ? (

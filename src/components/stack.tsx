@@ -3,6 +3,7 @@
 import { Sparkles } from "lucide-react";
 
 import { languages, softSkills, stackCategories } from "@/content/data";
+import { cn } from "@/lib/utils";
 import { Badge } from "@/components/ui/badge";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
@@ -11,7 +12,7 @@ export function Stack() {
   return (
     <section
       id="stack"
-      className="relative scroll-mt-24 overflow-hidden border-y border-slate-200 bg-slate-50/80 py-20 md:py-28"
+      className="relative scroll-mt-24 overflow-hidden border-y border-[#e1e2d8] bg-[#efeee6] py-20 md:py-28"
     >
       <div
         aria-hidden
@@ -27,15 +28,15 @@ export function Stack() {
           >
             <Badge
               variant="outline"
-              className="hidden shrink-0 gap-1.5 bg-white font-mono text-[11px] md:inline-flex"
+              className="hidden shrink-0 gap-1.5 bg-[#fffefa] font-mono text-[11px] md:inline-flex"
             >
-              <Sparkles className="size-3 text-indigo-500" />
+              <Sparkles className="size-3 text-primary" />
               Aprendizaje continuo
             </Badge>
           </SectionHeading>
         </Reveal>
 
-        <div className="mt-9 grid gap-5 md:grid-cols-3">
+        <div className="mt-10 grid gap-8 md:grid-cols-3 md:gap-0 md:divide-x md:divide-[#d4d7cc]">
           {stackCategories.map((category, index) => {
             const Icon = category.icon;
 
@@ -43,18 +44,23 @@ export function Stack() {
               <Reveal
                 key={category.id}
                 delay={index * 0.06}
-                className="h-full"
+                className={cn(
+                  "h-full",
+                  index === 0 && "md:pr-8",
+                  index === 1 && "md:px-8",
+                  index === 2 && "md:pl-8",
+                )}
               >
-                <div className="group flex h-full flex-col gap-5 rounded-xl border border-slate-200 bg-white p-6 shadow-xs transition-all duration-200 hover:border-indigo-200 hover:shadow-sm">
+                <div className="group flex h-full flex-col gap-5 py-2">
                   <div className="flex items-start gap-3">
-                    <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-indigo-100 bg-indigo-50 text-indigo-600">
+                    <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-[#d6e0cb] bg-[#e5edd9] text-primary">
                       <Icon className="size-5" />
                     </span>
                     <div className="flex flex-col gap-1">
                       <h3 className="text-sm font-semibold text-slate-900">
                         {category.label}
                       </h3>
-                      <p className="text-sm leading-relaxed text-slate-500">
+                      <p className="text-sm leading-relaxed text-slate-600">
                         {category.description}
                       </p>
                     </div>
@@ -64,14 +70,14 @@ export function Stack() {
                     {category.items.map((item) => (
                       <span
                         key={item}
-                        className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 font-mono text-[11px] text-slate-700 transition-colors group-hover:border-slate-300 group-hover:bg-white"
+                        className="rounded-md border border-[#dedfd5] bg-white/75 px-2.5 py-1.5 font-mono text-[11px] text-slate-700 transition-colors group-hover:border-[#c5d0bd] group-hover:bg-white"
                       >
                         {item}
                       </span>
                     ))}
                   </div>
 
-                  <span className="mt-auto border-t border-slate-100 pt-4 font-mono text-[10px] tracking-wide text-slate-400">
+                  <span className="mt-auto border-t border-[#d9dbd1] pt-4 font-mono text-[10px] tracking-wide text-slate-500">
                     {category.items.length} tecnologías
                   </span>
                 </div>
@@ -81,7 +87,7 @@ export function Stack() {
         </div>
 
         <Reveal delay={0.12} className="mt-6">
-          <div className="grid gap-6 rounded-xl border border-slate-200 bg-white p-6 shadow-xs md:grid-cols-[1.4fr_0.6fr] md:p-7">
+          <div className="grid gap-6 rounded-xl border border-[#dedfd5] bg-[#fffefa] p-6 md:grid-cols-[1.4fr_0.6fr] md:p-7">
             <div className="flex flex-col gap-3">
               <h3 className="font-mono text-[11px] tracking-[0.14em] text-slate-500 uppercase">
                 Habilidades blandas
@@ -94,7 +100,7 @@ export function Stack() {
                 ))}
               </div>
             </div>
-            <div className="flex flex-col gap-3 md:border-l md:border-slate-100 md:pl-6">
+            <div className="flex flex-col gap-3 md:border-l md:border-[#e2e2d9] md:pl-6">
               <h3 className="font-mono text-[11px] tracking-[0.14em] text-slate-500 uppercase">
                 Idiomas
               </h3>
